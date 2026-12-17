@@ -52,6 +52,8 @@ const SPEECH_LANG = {
     hi: "hi-IN",
     kn: "kn-IN",
     te: "te-IN",
+    ta: "ta-IN",
+    ml: "ml-IN",
 };
 
 const micBtn = document.getElementById("micBtn");
