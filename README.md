@@ -1,6 +1,6 @@
 # 🌐 Multilingual AI Translator
 
-An AI-powered web app that translates text between **English, Hindi, Kannada and Telugu** — with **voice input** (speak to type) and **text-to-speech** (listen to the translation).
+An AI-powered web app that translates text between **- `English, Hindi, Kannada and Telugu` →`English, Hindi, Kannada, Telugu, Tamil and Malayalam`** — with **voice input** (speak to type) and **text-to-speech** (listen to the translation).
 
 🔗 **Live Demo:** https://multilingual-ai-566r.onrender.com
 
