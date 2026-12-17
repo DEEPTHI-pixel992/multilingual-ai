@@ -32,6 +32,8 @@ LANG_NAMES = {
     "hi": "Hindi",
     "kn": "Kannada",
     "te": "Telugu",
+    "ta": "Tamil",
+    "ml": "Malayalam",
 }
 
 # ---------- Phase 6: auto-detect the language ----------
@@ -40,7 +42,8 @@ def detect_language(text):
     prompt = (
         "Detect the language of the text below. "
         "Reply with ONLY one of these codes, nothing else: "
-        "en (English), hi (Hindi), kn (Kannada), te (Telugu).\n\n"
+        "en (English), hi (Hindi), kn (Kannada), te (Telugu), "
+        "ta (Tamil), ml (Malayalam).\n\n"
         f"{text}"
     )
     response = client.chat.completions.create(
