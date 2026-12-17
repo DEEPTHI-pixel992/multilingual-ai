@@ -4,11 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Multilingual AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
     <div class="container">
         <h1>Multilingual AI</h1>
+        <p class="subtitle">Translate between English, Hindi, Kannada &amp; Telugu — type or speak</p>
 
         <div class="row">
             <div class="col">
@@ -44,11 +47,13 @@
             <textarea id="outputText" placeholder="Translation appears here..." readonly></textarea>
             <button id="listenBtn" class="icon-btn" title="Listen to the translation">🔊 Listen</button>
         </div>
+
         <h2 class="history-title">Recent Translations</h2>
         <div id="historyList" class="history-list"></div>
+
+        <p class="footer">Built with Flask + Groq AI</p>
     </div>
 
     <script src="{{ url_for('static', filename='script.js') }}"></script>
-
 </body>
 </html>
